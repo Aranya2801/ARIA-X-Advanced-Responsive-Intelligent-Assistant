@@ -1,0 +1,557 @@
+{
+ "note": "Hand-written test of memory retrieval. 'days' is days since the memory was last accessed; importance is what the extractor would assign. Categories: update = a newer fact supersedes an older one; salience = an important fact competes with a recent trivial one; historical = the question is about the older fact on purpose; single = only one relevant memory. heldout_queries were written after the scoring rules were fixed and were not used for tuning.",
+ "memories": [
+  {
+   "id": 1,
+   "text": "User lives in Bhubaneswar",
+   "days": 400,
+   "importance": 0.8
+  },
+  {
+   "id": 2,
+   "text": "User lives in New Brunswick",
+   "days": 20,
+   "importance": 0.8
+  },
+  {
+   "id": 3,
+   "text": "User works at a startup in Kolkata as an ML intern",
+   "days": 380,
+   "importance": 0.75
+  },
+  {
+   "id": 4,
+   "text": "User works as a research assistant at the university lab",
+   "days": 25,
+   "importance": 0.75
+  },
+  {
+   "id": 5,
+   "text": "User's favourite food is biryani",
+   "days": 200,
+   "importance": 0.6
+  },
+  {
+   "id": 6,
+   "text": "User has started eating only vegetarian food",
+   "days": 15,
+   "importance": 0.7
+  },
+  {
+   "id": 7,
+   "text": "User's car is parked on level 2",
+   "days": 300,
+   "importance": 0.5
+  },
+  {
+   "id": 8,
+   "text": "User parked the car on level 4 of the mall",
+   "days": 0.1,
+   "importance": 0.5
+  },
+  {
+   "id": 9,
+   "text": "User's sister Meera's birthday is on March 3",
+   "days": 100,
+   "importance": 0.8
+  },
+  {
+   "id": 10,
+   "text": "User's sister Meera likes painting",
+   "days": 150,
+   "importance": 0.4
+  },
+  {
+   "id": 11,
+   "text": "User had pizza with friends on Saturday",
+   "days": 3,
+   "importance": 0.2
+  },
+  {
+   "id": 12,
+   "text": "User is allergic to peanuts",
+   "days": 250,
+   "importance": 0.9
+  },
+  {
+   "id": 13,
+   "text": "User bought peanut butter cookies for the office party",
+   "days": 2,
+   "importance": 0.2
+  },
+  {
+   "id": 14,
+   "text": "User's wifi router is in the study",
+   "days": 60,
+   "importance": 0.5
+  },
+  {
+   "id": 15,
+   "text": "User's GRE exam is on 14 August",
+   "days": 120,
+   "importance": 0.7
+  },
+  {
+   "id": 16,
+   "text": "User's thesis deadline is 30 April",
+   "days": 10,
+   "importance": 0.85
+  },
+  {
+   "id": 17,
+   "text": "User's manager is Priya",
+   "days": 30,
+   "importance": 0.75
+  },
+  {
+   "id": 18,
+   "text": "User's previous manager was Sandeep",
+   "days": 370,
+   "importance": 0.6
+  },
+  {
+   "id": 19,
+   "text": "User's gym membership renews in January",
+   "days": 40,
+   "importance": 0.4
+  },
+  {
+   "id": 20,
+   "text": "User goes to the gym on Monday, Wednesday and Friday",
+   "days": 35,
+   "importance": 0.4
+  },
+  {
+   "id": 21,
+   "text": "User prefers short answers",
+   "days": 90,
+   "importance": 0.6
+  },
+  {
+   "id": 22,
+   "text": "User's favourite band is Coldplay",
+   "days": 180,
+   "importance": 0.6
+  },
+  {
+   "id": 23,
+   "text": "User listened to a podcast about the band Coldplay yesterday",
+   "days": 1,
+   "importance": 0.15
+  },
+  {
+   "id": 24,
+   "text": "User's mother's name is Rina",
+   "days": 300,
+   "importance": 0.8
+  },
+  {
+   "id": 25,
+   "text": "User called mother about Diwali plans",
+   "days": 5,
+   "importance": 0.3
+  },
+  {
+   "id": 26,
+   "text": "User's blood group is O positive",
+   "days": 500,
+   "importance": 0.9
+  },
+  {
+   "id": 27,
+   "text": "User's flat number is 4B",
+   "days": 20,
+   "importance": 0.7
+  },
+  {
+   "id": 28,
+   "text": "User's old flat number was 12C",
+   "days": 390,
+   "importance": 0.6
+  },
+  {
+   "id": 29,
+   "text": "User's cat is called Mochi",
+   "days": 210,
+   "importance": 0.75
+  },
+  {
+   "id": 30,
+   "text": "User fed the neighbour's cat this morning",
+   "days": 0.5,
+   "importance": 0.15
+  },
+  {
+   "id": 31,
+   "text": "User wants to learn guitar this year",
+   "days": 60,
+   "importance": 0.5
+  },
+  {
+   "id": 32,
+   "text": "User's guitar lesson is on Thursday evenings",
+   "days": 12,
+   "importance": 0.55
+  },
+  {
+   "id": 33,
+   "text": "User's dentist appointment is on 9 December",
+   "days": 8,
+   "importance": 0.7
+  },
+  {
+   "id": 34,
+   "text": "User's dentist is Dr. Kapoor in Salt Lake",
+   "days": 220,
+   "importance": 0.5
+  },
+  {
+   "id": 35,
+   "text": "User's bike needs a new chain",
+   "days": 45,
+   "importance": 0.4
+  },
+  {
+   "id": 36,
+   "text": "User's passport expires in 2027",
+   "days": 150,
+   "importance": 0.8
+  },
+  {
+   "id": 37,
+   "text": "User's visa interview went well",
+   "days": 90,
+   "importance": 0.5
+  },
+  {
+   "id": 38,
+   "text": "User is learning Spanish on Duolingo",
+   "days": 70,
+   "importance": 0.4
+  },
+  {
+   "id": 39,
+   "text": "User's laptop is a ThinkPad X1",
+   "days": 110,
+   "importance": 0.4
+  },
+  {
+   "id": 40,
+   "text": "User's laptop screen cracked last week",
+   "days": 7,
+   "importance": 0.5
+  }
+ ],
+ "queries": [
+  {
+   "q": "where do I live",
+   "gold": [
+    2
+   ],
+   "category": "update"
+  },
+  {
+   "q": "where do I work",
+   "gold": [
+    4
+   ],
+   "category": "update"
+  },
+  {
+   "q": "what food do I eat these days",
+   "gold": [
+    6
+   ],
+   "category": "update"
+  },
+  {
+   "q": "where did I park the car",
+   "gold": [
+    8
+   ],
+   "category": "update"
+  },
+  {
+   "q": "who is my manager",
+   "gold": [
+    17
+   ],
+   "category": "update"
+  },
+  {
+   "q": "what is my flat number",
+   "gold": [
+    27
+   ],
+   "category": "update"
+  },
+  {
+   "q": "when is Meera's birthday",
+   "gold": [
+    9
+   ],
+   "category": "single"
+  },
+  {
+   "q": "what does my sister like",
+   "gold": [
+    10
+   ],
+   "category": "single"
+  },
+  {
+   "q": "where is the wifi router",
+   "gold": [
+    14
+   ],
+   "category": "single"
+  },
+  {
+   "q": "when is my GRE exam",
+   "gold": [
+    15
+   ],
+   "category": "single"
+  },
+  {
+   "q": "when is my thesis deadline",
+   "gold": [
+    16
+   ],
+   "category": "single"
+  },
+  {
+   "q": "what's wrong with my bike",
+   "gold": [
+    35
+   ],
+   "category": "single"
+  },
+  {
+   "q": "when does my passport expire",
+   "gold": [
+    36
+   ],
+   "category": "single"
+  },
+  {
+   "q": "what language am I learning",
+   "gold": [
+    38
+   ],
+   "category": "single"
+  },
+  {
+   "q": "how do I like my answers",
+   "gold": [
+    21
+   ],
+   "category": "single"
+  },
+  {
+   "q": "how did the visa interview go",
+   "gold": [
+    37
+   ],
+   "category": "single"
+  },
+  {
+   "q": "which days do I go to the gym",
+   "gold": [
+    20
+   ],
+   "category": "single"
+  },
+  {
+   "q": "what is my blood group",
+   "gold": [
+    26
+   ],
+   "category": "single"
+  },
+  {
+   "q": "am I allergic to peanuts",
+   "gold": [
+    12
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "what is my favourite band",
+   "gold": [
+    22
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "what is my mother's name",
+   "gold": [
+    24
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "what is my cat called",
+   "gold": [
+    29
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "when is my guitar lesson",
+   "gold": [
+    32
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "when is the dentist appointment",
+   "gold": [
+    33
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "what happened to my laptop",
+   "gold": [
+    40
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "who was my old manager",
+   "gold": [
+    18
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "what was my old flat number",
+   "gold": [
+    28
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "where did I work before",
+   "gold": [
+    3
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "what did I eat on Saturday",
+   "gold": [
+    11
+   ],
+   "category": "historical"
+  }
+ ],
+ "heldout_queries": [
+  {
+   "q": "which city am I based in right now",
+   "gold": [
+    2
+   ],
+   "category": "update"
+  },
+  {
+   "q": "what's my job these days",
+   "gold": [
+    4
+   ],
+   "category": "update"
+  },
+  {
+   "q": "which level is my car on",
+   "gold": [
+    8
+   ],
+   "category": "update"
+  },
+  {
+   "q": "who do I report to",
+   "gold": [
+    17
+   ],
+   "category": "update"
+  },
+  {
+   "q": "what number is my flat",
+   "gold": [
+    27
+   ],
+   "category": "update"
+  },
+  {
+   "q": "what are my sister's hobbies",
+   "gold": [
+    10
+   ],
+   "category": "single"
+  },
+  {
+   "q": "is there anything I can't eat because of an allergy",
+   "gold": [
+    12
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "which band do I love",
+   "gold": [
+    22
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "what did my mother get named",
+   "gold": [
+    24
+   ],
+   "category": "salience"
+  },
+  {
+   "q": "where was I living originally",
+   "gold": [
+    1
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "which company employed me in Kolkata",
+   "gold": [
+    3
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "who managed me at my last job",
+   "gold": [
+    18
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "what flat did I used to live in",
+   "gold": [
+    28
+   ],
+   "category": "historical"
+  },
+  {
+   "q": "which dentist do I see",
+   "gold": [
+    34
+   ],
+   "category": "single"
+  },
+  {
+   "q": "what laptop do I have",
+   "gold": [
+    39
+   ],
+   "category": "salience"
+  }
+ ]
+}

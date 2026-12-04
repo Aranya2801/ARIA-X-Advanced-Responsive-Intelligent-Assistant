@@ -1,0 +1,276 @@
+{
+  "embeddings": "hybrid",
+  "n_memories": 40,
+  "n_queries": 29,
+  "variants": {
+    "relevance only": {
+      "hit@1": 0.828,
+      "hit@3": 0.966,
+      "mrr": 0.905,
+      "hit@1_by_category": {
+        "historical": "2/4",
+        "salience": "6/7",
+        "single": "12/12",
+        "update": "4/6"
+      }
+    },
+    "+ importance": {
+      "hit@1": 0.828,
+      "hit@3": 1.0,
+      "mrr": 0.914,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "7/7",
+        "single": "12/12",
+        "update": "4/6"
+      }
+    },
+    "+ recency": {
+      "hit@1": 0.621,
+      "hit@3": 0.759,
+      "mrr": 0.703,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "6/7",
+        "single": "7/12",
+        "update": "4/6"
+      }
+    },
+    "+ recency + importance": {
+      "hit@1": 0.621,
+      "hit@3": 0.828,
+      "mrr": 0.745,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "6/7",
+        "single": "6/12",
+        "update": "5/6"
+      }
+    },
+    "+ recency + importance, gated 0.8": {
+      "hit@1": 0.897,
+      "hit@3": 0.966,
+      "mrr": 0.938,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "7/7",
+        "single": "12/12",
+        "update": "6/6"
+      }
+    },
+    "+ recency, temporal cue": {
+      "hit@1": 0.69,
+      "hit@3": 0.828,
+      "mrr": 0.76,
+      "hit@1_by_category": {
+        "historical": "3/4",
+        "salience": "6/7",
+        "single": "7/12",
+        "update": "4/6"
+      }
+    },
+    "+ recency + importance, temporal cue": {
+      "hit@1": 0.724,
+      "hit@3": 0.897,
+      "mrr": 0.824,
+      "hit@1_by_category": {
+        "historical": "4/4",
+        "salience": "6/7",
+        "single": "6/12",
+        "update": "5/6"
+      }
+    },
+    "+ recency, min-max relevance": {
+      "hit@1": 0.862,
+      "hit@3": 0.966,
+      "mrr": 0.917,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "6/7",
+        "single": "12/12",
+        "update": "6/6"
+      }
+    },
+    "+ recency, gated 0.8": {
+      "hit@1": 0.897,
+      "hit@3": 0.966,
+      "mrr": 0.936,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "7/7",
+        "single": "12/12",
+        "update": "6/6"
+      }
+    },
+    "+ recency, gated 0.8, temporal cue (default)": {
+      "hit@1": 0.966,
+      "hit@3": 1.0,
+      "mrr": 0.977,
+      "hit@1_by_category": {
+        "historical": "3/4",
+        "salience": "7/7",
+        "single": "12/12",
+        "update": "6/6"
+      }
+    }
+  },
+  "heldout": {
+    "relevance only": {
+      "hit@1": 0.333,
+      "hit@3": 0.6,
+      "mrr": 0.516,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "3/4",
+        "single": "0/2",
+        "update": "1/5"
+      }
+    },
+    "+ importance": {
+      "hit@1": 0.333,
+      "hit@3": 0.667,
+      "mrr": 0.534,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "3/4",
+        "single": "0/2",
+        "update": "1/5"
+      }
+    },
+    "+ recency": {
+      "hit@1": 0.133,
+      "hit@3": 0.2,
+      "mrr": 0.237,
+      "hit@1_by_category": {
+        "historical": "0/4",
+        "salience": "0/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency + importance": {
+      "hit@1": 0.133,
+      "hit@3": 0.2,
+      "mrr": 0.245,
+      "hit@1_by_category": {
+        "historical": "0/4",
+        "salience": "0/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency + importance, gated 0.8": {
+      "hit@1": 0.333,
+      "hit@3": 0.667,
+      "mrr": 0.51,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "2/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency, temporal cue": {
+      "hit@1": 0.267,
+      "hit@3": 0.333,
+      "mrr": 0.357,
+      "hit@1_by_category": {
+        "historical": "2/4",
+        "salience": "0/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency + importance, temporal cue": {
+      "hit@1": 0.267,
+      "hit@3": 0.333,
+      "mrr": 0.366,
+      "hit@1_by_category": {
+        "historical": "2/4",
+        "salience": "0/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency, min-max relevance": {
+      "hit@1": 0.333,
+      "hit@3": 0.6,
+      "mrr": 0.486,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "2/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency, gated 0.8": {
+      "hit@1": 0.333,
+      "hit@3": 0.667,
+      "mrr": 0.521,
+      "hit@1_by_category": {
+        "historical": "1/4",
+        "salience": "2/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    },
+    "+ recency, gated 0.8, temporal cue (default)": {
+      "hit@1": 0.467,
+      "hit@3": 0.667,
+      "mrr": 0.588,
+      "hit@1_by_category": {
+        "historical": "3/4",
+        "salience": "2/4",
+        "single": "0/2",
+        "update": "2/5"
+      }
+    }
+  },
+  "grid_top5": [
+    {
+      "recency": 0.25,
+      "importance": 0,
+      "half_life_days": 7,
+      "gate": 0.9,
+      "hit@1": 0.931,
+      "mrr": 0.957
+    },
+    {
+      "recency": 0.25,
+      "importance": 0,
+      "half_life_days": 14,
+      "gate": 0.9,
+      "hit@1": 0.931,
+      "mrr": 0.957
+    },
+    {
+      "recency": 0.25,
+      "importance": 0,
+      "half_life_days": 60,
+      "gate": 0.9,
+      "hit@1": 0.931,
+      "mrr": 0.957
+    },
+    {
+      "recency": 0.25,
+      "importance": 0.15,
+      "half_life_days": 7,
+      "gate": 0.9,
+      "hit@1": 0.931,
+      "mrr": 0.957
+    },
+    {
+      "recency": 0.25,
+      "importance": 0.15,
+      "half_life_days": 14,
+      "gate": 0.9,
+      "hit@1": 0.931,
+      "mrr": 0.957
+    }
+  ],
+  "search_latency_ms": {
+    "100": 0.04,
+    "1000": 0.67,
+    "10000": 8.08
+  }
+}
