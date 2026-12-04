@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.venv
+data/aria.db
+data/router.joblib
+.env
