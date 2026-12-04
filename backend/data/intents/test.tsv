@@ -1,0 +1,161 @@
+intent	text
+conversation	hey how's it going
+conversation	um hello are you there
+conversation	can you tell me something interesting
+conversation	what's your name again
+conversation	i feel kind of stressed honestly
+conversation	lol that's funny
+conversation	how tall is mount everest
+conversation	what's the boiling point of water in fahrenheit
+conversation	who painted the mona lisa
+conversation	why do cats purr
+conversation	what's 12 times 8
+conversation	thank you so much aria
+conversation	are you a robot
+conversation	explain gravity like i'm five
+conversation	what is the difference between weather and climate
+conversation	do you like music
+conversation	sorry i was just testing
+conversation	what language do they speak in brazil
+conversation	how far is the moon
+conversation	that's all for now bye
+research	any news on the monsoon this year
+research	check the latest stock price of tata motors
+research	find me the newest research on llm hallucination
+research	what are the reviews saying about the oneplus 13
+research	who won the f1 race this weekend
+research	look into recent changes to us student visa rules
+research	what's the latest on the cyclone in odisha
+research	search for cheap hotels in shimla
+research	find the release date of gta 6
+research	what's the current repo rate in india
+research	look up the menu of the cafe on camac street
+research	are there any good hackathons happening this month
+research	get the latest scores from the ipl game
+research	find me a source for the claim that coffee improves memory
+research	search github for open source voice assistants
+research	how much is gold selling for today
+research	what's new in python 3.14
+research	find articles comparing postgres and mongodb
+research	whats the traffic like on the bridge right now
+research	look up the population of tokyo in 2025
+coding	my flask app throws a 500 error on post requests
+coding	how do i write a decorator in python
+coding	can you help me fix this null pointer exception
+coding	whats the fastest way to remove duplicates from a list
+coding	write a function to flatten a nested array in js
+coding	my npm install fails with eresolve
+coding	explain how a hash map works internally
+coding	help me write a dockerfile for a node app
+coding	how do i undo my last git commit
+coding	make this python script run in parallel
+coding	what's wrong with this for loop it never ends
+coding	how do i connect to postgres from python
+coding	write a quicksort in c plus plus
+coding	my jest tests are timing out
+coding	generate typescript types for this json
+coding	how do i add authentication to my fastapi backend
+coding	explain closures in javascript
+coding	why does my numpy array have the wrong shape
+coding	write a recursive fibonacci with memoization
+coding	how can i speed up my sql query with an index
+document	can you write a mail to hr about my salary slip
+document	help me draft a message to my landlord about the leaking tap
+document	write an apology letter to a client for the delay
+document	draft a linkedin post announcing my new job
+document	help me write my statement of purpose intro
+document	make this paragraph sound less formal
+document	write a farewell message for a colleague
+document	draft an email asking for a recommendation letter
+document	create a short report on our quarterly sales
+document	polish my cover letter
+document	write a toast for my best friend's wedding
+document	draft an invitation for our team dinner
+document	write a summary of this meeting transcript
+document	compose a reply declining the job offer politely
+document	write the introduction section for my thesis
+document	rewrite this as bullet points for a slide
+document	help me write a complaint to the airline about my lost bag
+document	write a story for my niece about a dragon
+document	draft a short note to my neighbour about the noise
+document	write a product review for my new headphones
+task	can you remind me to pay rent on the first
+task	remind me to stretch in an hour
+task	add eggs and bread to the shopping list
+task	whats left on my todo
+task	set an alarm for seven thirty tomorrow
+task	dont let me forget the meeting at 4
+task	put call the plumber on my list
+task	mark call the plumber as done
+task	remind me about my flight on saturday morning
+task	show me today's tasks
+task	add a task to finish the slides by thursday
+task	remind me every monday to submit timesheets
+task	delete the milk reminder
+task	what's due this week
+task	set a 25 minute timer
+task	remind me tonight to charge my phone
+task	i finished the report you can tick it off
+task	add renew gym membership to my reminders
+task	any reminders for tomorrow
+task	remind me in 5 minutes
+memory	remember that i'm left handed
+memory	what do you remember about me
+memory	my brother's name is arjun keep that in mind
+memory	whats my brothers name
+memory	i work at a bank remember that
+memory	where do i work
+memory	remember that my anniversary is on june 12
+memory	when's my anniversary
+memory	forget my old phone number
+memory	note that i don't drink coffee
+memory	do i drink coffee
+memory	you know i love hiking right remember that
+memory	what are my hobbies
+memory	remember my flat number is 4b
+memory	what's my flat number
+memory	store that my favourite cuisine is thai
+memory	did i ever tell you about my dog
+memory	remember the wifi router is in the study
+memory	where's the wifi router
+memory	what have i told you so far
+vision	what is this thing i'm showing you
+vision	can you describe the photo i sent
+vision	read the numbers in this screenshot
+vision	whats in the image
+vision	tell me what this graph is showing
+vision	what animal is in this pic
+vision	can you read my handwriting in this photo
+vision	check this picture of my code error
+vision	what's the name of the building in this photo
+vision	how many cars are in the image
+vision	describe this painting i uploaded
+vision	read the expiry date on this packet photo
+vision	what's this error dialog in my screenshot say
+vision	does this photo look blurry
+vision	extract the text from the attached page image
+vision	which flower is this in the picture
+vision	what's the total amount on this invoice image
+vision	describe what's happening in this frame
+vision	can you identify this car model from the image
+vision	what's on the whiteboard in this photo
+planning	help me plan my week
+planning	i want to learn data structures in two months make me a plan
+planning	plan a weekend getaway near bangalore
+planning	how should i prepare for my ms applications
+planning	give me a schedule to finish my thesis by may
+planning	plan a surprise party for my friend
+planning	make me a 4 week running plan
+planning	how do i break down a big project like building a website
+planning	what's a good roadmap for becoming a backend developer
+planning	plan my budget for this month
+planning	organise my study time for physics and maths
+planning	create a plan to read more books
+planning	help me plan the sprint for next week
+planning	plan a family trip to kerala for five days
+planning	outline a strategy to get better at chess
+planning	how should i plan my first week at a new job
+planning	make a timeline for launching our podcast
+planning	plan out my weekend so i get chores done
+planning	steps to prepare for a marathon in six months
+planning	help me plan a garden for my balcony

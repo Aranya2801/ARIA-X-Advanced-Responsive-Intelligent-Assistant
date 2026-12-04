@@ -1,0 +1,272 @@
+intent	text
+conversation	hi there
+conversation	hello aria
+conversation	good morning
+conversation	how are you doing today
+conversation	what's up
+conversation	tell me a joke
+conversation	i'm feeling a bit tired today
+conversation	thanks a lot
+conversation	that was really helpful
+conversation	who are you
+conversation	what can you do
+conversation	do you have feelings
+conversation	what's your favourite movie
+conversation	i had a long day at work
+conversation	can we just chat for a bit
+conversation	what's the meaning of life
+conversation	are you smarter than siri
+conversation	say something funny
+conversation	good night aria
+conversation	how was your day
+conversation	i'm bored
+conversation	what do you think about cats
+conversation	you're pretty cool
+conversation	ok cool
+conversation	never mind
+conversation	why is the sky blue
+conversation	what's the capital of australia
+conversation	how many legs does a spider have
+conversation	explain photosynthesis in simple words
+conversation	what does serendipity mean
+conversation	who wrote pride and prejudice
+conversation	convert 5 miles to kilometers
+conversation	what is 15 percent of 240
+conversation	how do airplanes stay in the air
+conversation	is a tomato a fruit
+research	search the web for electric car sales this year
+research	what's the latest news on the chandrayaan mission
+research	look up reviews for the pixel 10
+research	find recent papers on retrieval augmented generation
+research	who won the match last night
+research	google the opening hours of the city library
+research	what are people saying about the new iphone
+research	find me articles about climate policy in india
+research	search for the best laptops under 60000
+research	what's the current price of bitcoin
+research	latest updates on the stock market today
+research	look up the weather forecast for kolkata
+research	find sources about microplastics in drinking water
+research	any news about openai this week
+research	compare reviews of sony and bose headphones
+research	research the history of the silk road and give me sources
+research	what happened in the elections yesterday
+research	check what's trending on twitter right now
+research	find the official documentation for fastapi websockets
+research	search arxiv for papers on speech emotion recognition
+research	who is the current ceo of infosys
+research	look up flight prices from delhi to new york
+research	find out when the next solar eclipse is visible from india
+research	what are the top rated restaurants near park street
+research	get me the latest cricket scores
+research	find statistics on unemployment in the us
+research	search wikipedia for alan turing
+research	how much does a tesla model 3 cost now
+research	any recent breakthroughs in fusion energy
+research	find a summary of today's headlines
+research	look for tutorials on kubernetes for beginners
+research	what's the exchange rate for dollar to rupee today
+research	find me some recent reviews of the movie dune part two
+research	is the metro running today
+coding	write a python function to reverse a linked list
+coding	why am i getting a keyerror in this dictionary
+coding	fix this bug in my react component
+coding	how do i read a csv file with pandas
+coding	explain what this regex does
+coding	convert this javascript code to typescript
+coding	my docker container keeps exiting with code 137
+coding	write a sql query to get the top 5 customers by revenue
+coding	what's the difference between a list and a tuple in python
+coding	how do i center a div with flexbox
+coding	debug this segmentation fault in my c program
+coding	write unit tests for this function
+coding	optimize this loop it's too slow
+coding	how do i set up a virtual environment
+coding	write a bash script to rename all jpg files
+coding	what does async await actually do in javascript
+coding	implement binary search in java
+coding	my git push got rejected what do i do
+coding	how do i use useeffect properly
+coding	explain big o notation with an example
+coding	refactor this class to use dependency injection
+coding	traceback says module not found numpy
+coding	write a dockerfile for a fastapi app
+coding	how to merge two dataframes on a column
+coding	create a rest api endpoint in express
+coding	why is my css not applying
+coding	how do i sort a dictionary by value
+coding	code a simple tic tac toe game in python
+coding	what is a race condition and how do i avoid it
+coding	generate a regex for validating email addresses
+coding	my pytorch model gives nan loss
+coding	how do i deploy a flask app on render
+coding	write a function that checks if a string is a palindrome
+coding	how to handle exceptions in rust
+document	write an email to my professor asking for an extension
+document	draft a cover letter for a data scientist role
+document	help me write a leave application
+document	compose a thank you note for my interviewer
+document	write a short bio for my linkedin profile
+document	draft a formal complaint letter to my internet provider
+document	write a blog post about my trip to sikkim
+document	summarize this article into a one page report
+document	create a meeting agenda for tomorrow's standup
+document	write a statement of purpose for an ms program
+document	proofread this paragraph for grammar
+document	rewrite this email so it sounds more professional
+document	draft a resignation letter
+document	write a product description for handmade candles
+document	make my resume summary sound better
+document	write minutes for the project meeting
+document	create a press release for our app launch
+document	draft a reply to this customer complaint
+document	write an essay on renewable energy
+document	turn these notes into a proper report
+document	write a recommendation letter for my intern
+document	help me write a speech for my sister's wedding
+document	draft a newsletter for our college club
+document	write a polite follow up email after an interview
+document	create a one page project proposal
+document	rephrase this paragraph in simpler words
+document	write an abstract for my research paper
+document	draft terms and conditions for a small website
+document	write a birthday message for my manager
+document	format this text as a memo
+document	write a lab report introduction about enzyme activity
+document	draft a notice to tenants about water supply timing
+document	write instructions for using the office printer
+document	write a poem for my mom's birthday
+task	remind me to call mom at 7 pm
+task	set a reminder for my dentist appointment tomorrow
+task	add buy milk to my to do list
+task	what's on my to do list
+task	remind me in 20 minutes to check the oven
+task	set an alarm for 6 am
+task	i need to submit the assignment by friday remind me
+task	show my reminders
+task	mark the grocery task as done
+task	add pay electricity bill to my tasks
+task	remind me to water the plants every evening
+task	what do i have to do today
+task	set a timer for 10 minutes
+task	clear all completed tasks
+task	remind me about the meeting on monday at 10
+task	put renew passport on my list
+task	delete the reminder about the gym
+task	what reminders do i have this week
+task	remind me tomorrow to email ravi
+task	create a task to clean the room
+task	schedule a reminder to water the plants
+task	did i finish all my tasks
+task	remind me to drink water every hour
+task	add call the bank to tomorrow's tasks
+task	reschedule my reminder to 5 pm
+task	list my pending tasks
+task	remind me at noon to join the zoom call
+task	wake me up at 5 30
+task	add pick up laundry to my todo
+task	how many tasks are left
+task	cancel tomorrow's reminder
+task	remind me to back up my laptop on sunday
+task	set a reminder two hours from now to stretch
+task	tick off the essay task
+memory	remember that my favourite colour is blue
+memory	my name is rohan
+memory	what's my name
+memory	do you remember where i work
+memory	what do you know about me
+memory	remember that my sister's birthday is on march 3
+memory	forget what i told you about my address
+memory	i live in bhubaneswar remember that
+memory	what's my favourite food
+memory	did i tell you my sister's name
+memory	keep in mind that i prefer short answers
+memory	remember my car is parked on level 2
+memory	where did i park
+memory	note that i'm vegetarian
+memory	you should know i work as a nurse
+memory	remember that i have a cat called mochi
+memory	what's my cat's name
+memory	remember this my spare keys are in the blue drawer
+memory	what do you remember about my job
+memory	i moved to pune last month keep that in mind
+memory	when is my sister's birthday
+memory	remember that i hate horror movies
+memory	what kind of movies do i like
+memory	please store this my blood group is o positive
+memory	recall what i said about my exams
+memory	forget everything about my old job
+memory	my favourite band is coldplay remember it
+memory	what's my favourite band
+memory	do you know where i'm from
+memory	save this fact i wake up at 6 every day
+memory	what did i tell you yesterday about my plans
+memory	remember my manager's name is priya
+memory	who is my manager
+vision	what's in this picture
+vision	describe this image
+vision	can you read the text in this screenshot
+vision	what breed is the dog in this photo
+vision	analyze this chart for me
+vision	what plant is this from the photo
+vision	extract the table from this image
+vision	what does this diagram show
+vision	read this handwritten note
+vision	how many people are in this photo
+vision	identify the landmark in this picture
+vision	what's wrong with my circuit in this photo
+vision	translate the sign in this image
+vision	what brand is this shoe in the picture
+vision	describe the graph i just uploaded
+vision	what colour is the car in the image
+vision	look at this screenshot and tell me the error
+vision	caption this photo for instagram
+vision	what's written on this receipt
+vision	compare these two images
+vision	find the total on this bill photo
+vision	what font is used in this image
+vision	can you see my camera
+vision	what am i holding up to the camera
+vision	describe the scene in this video frame
+vision	is this photo edited
+vision	what species of bird is this in the photo
+vision	summarize the slide in this image
+vision	read the meter reading from this photo
+vision	check if this form photo is filled correctly
+vision	what's the math problem in this picture and solve it
+vision	look at my outfit in the photo what do you think
+vision	convert this whiteboard photo into notes
+planning	plan my week so i can study for exams and still go to the gym
+planning	make a roadmap to learn machine learning in six months
+planning	help me plan a three day trip to goa
+planning	create a study plan for gate data science
+planning	break down my thesis into smaller steps
+planning	how should i plan my day tomorrow
+planning	plan a birthday party for 20 people on a budget
+planning	make a workout plan for beginners
+planning	give me a step by step plan to launch my side project
+planning	i want to switch careers to data engineering how should i go about it
+planning	plan a weekly meal schedule
+planning	outline the steps to move to a new city
+planning	create a 30 day plan to improve my spoken english
+planning	help me prioritize my tasks for this sprint
+planning	what's the best strategy to prepare for interviews in two weeks
+planning	plan the milestones for our app release
+planning	how do i structure my day to be more productive
+planning	make a savings plan to buy a laptop by december
+planning	plan a road trip from kolkata to darjeeling
+planning	create a revision schedule for my semester exams
+planning	help me set goals for next quarter
+planning	break this project into phases with deadlines
+planning	plan out how to write a research paper in a month
+planning	design a learning path for react
+planning	how should i organise my wedding preparation
+planning	lay out a plan for cleaning the whole house this weekend
+planning	plan a product launch campaign
+planning	what steps should i take to apply for ms in the us
+planning	plan my reading list for the year
+planning	make a schedule for practicing guitar daily
+planning	help me plan a hackathon for my college
+planning	draft a strategy to grow my youtube channel
+planning	how do i plan a move abroad step by step
+planning	create a project timeline for building a mobile app
