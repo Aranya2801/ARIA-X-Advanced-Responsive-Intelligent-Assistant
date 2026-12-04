@@ -44,7 +44,7 @@ Before the agent runs, the orchestrator extracts any facts from the message, ret
 
 ## Running it
 
-You need Python 3.11+ and Node 20+. Docker is optional.
+You need Python 3.11+ and Node 22+. Docker is optional.
 
 ### Windows (PowerShell)
 
